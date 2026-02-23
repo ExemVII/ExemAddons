@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.exemaddons.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExemAddonsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
